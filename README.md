@@ -1,4 +1,4 @@
-je veux ameliorer ca et quel projet j ajoute ici \<p align="center">\
+\<p align="center">\
 &#x20; \<img src="banner.png" alt="Doua Aouannar Banner" width="100%"/>\
 \</p>\
 \
