@@ -1,282 +1,210 @@
-
-<p align="center">
-  <img src="banner.png" alt="Doua Aouannar Banner" width="100%"/>
-</p>
-
-<h1 align="center">Hi, I'm Doua AOUANNAR 👋</h1>
-
-<h3 align="center">
-AI Engineering Student | Machine Learning • Generative AI • Deep Learning • MLOps
-</h3>
-
-<p align="center">
-  <a href="https://doua-aouannar-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/doua-aouannar-3618912b9">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:daouannar20@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
-## 👩‍💻 About Me
-
-I am a final-year Artificial Intelligence Engineering student at **ENIAD — Mohammed First University**, Morocco.
-
-My interests include building end-to-end AI solutions, from data collection and preprocessing to model development, evaluation, deployment and monitoring.
-
-I have hands-on experience in:
-
-- Machine Learning & Predictive Analytics
-- Deep Learning & Computer Vision
-- Generative AI, LLMs & Retrieval-Augmented Generation (RAG)
-- NLP, OCR & Intelligent Document Processing
-- Agentic AI & Multi-Agent Systems
-- Data Engineering, MLOps & Cloud Deployment
-
-🎯 **Currently seeking a 6-month final-year engineering internship (PFE), starting February 1, 2027, in Morocco or internationally.**
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts" />
-</p>
-
-`Python` `Java` `JavaScript` `TypeScript` `SQL`
-
-### 🤖 Machine Learning & Deep Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
-</p>
-
-`Scikit-learn` `PyTorch` `TensorFlow` `Keras` `XGBoost` `LightGBM` `Random Forest` `CNN` `LSTM` `YOLO` `Ultralytics` `OpenCV` `DeepFace`
-
-### 🧠 Generative AI & Agentic AI
-
-`LLMs` `RAG` `NLP` `LangChain` `LangGraph` `MCP` `Hugging Face` `Ollama` `Groq` `BM25` `TF-IDF` `FAISS` `Embeddings` `Semantic Search` `Prompt Engineering`
-
-### 📊 Data Science & Data Engineering
-
-`Pandas` `NumPy` `SciPy` `Matplotlib` `Seaborn` `Plotly` `Power BI` `Excel` `Hadoop` `HDFS` `YARN` `ETL`
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
-</p>
-
-### ⚙️ MLOps, DevOps & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,jenkins,aws,linux" />
-</p>
-
-`MLflow` `DVC` `CI/CD` `Model Versioning` `Continuous Training` `Model Monitoring` `Pytest`
-
-### 🌐 Software Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,flutter,laravel" />
-</p>
-
-`FastAPI` `Flask` `React` `Streamlit` `REST APIs` `JWT` `Flutter` `Laravel`
-
-### 📄 Intelligent Document Processing
-
-`OCR` `Tesseract` `EasyOCR` `PyMuPDF` `PDF Processing` `Information Extraction`
-
----
-
-## 🚀 Featured Projects
-
-### 🏛️ [Mizan — Intelligent Legal Assistant](https://github.com/AouannarDoua/LegalAI_Morocco_PFA)
-
-> Generative AI | RAG | NLP | Intelligent Document Processing
-
-Bilingual AI-powered legal assistant designed to simplify access to Moroccan legal and judicial information.
-
-- Automated collection and processing of 4,176 Moroccan judicial decisions and legal documents.
-- OCR and document extraction pipeline for scanned and digital PDFs.
-- RAG architecture with BM25 retrieval and source-grounded answer generation.
-- Llama 3.3 integration through Groq.
-- Full-stack application with dedicated AI microservices.
-
-**Results:** Recall@4 = 92% | MRR@8 = 94% | Response latency below 3 seconds.
-
-**Tech Stack:** `Python` `RAG` `BM25` `Llama 3.3` `Flask` `FastAPI` `React` `MySQL` `OCR` `Docker`
-
----
-
-### 🏭 [MaintenanceOps — Intelligent Predictive Maintenance](https://github.com/AouannarDoua/MaintenanceOps)
-
-> Machine Learning | MLOps | DevOps | Predictive Analytics
-
-End-to-end machine learning platform for predicting industrial equipment failures and managing the complete model lifecycle.
-
-- Data preparation, exploratory analysis and feature engineering.
-- Benchmarking of six machine learning models using the AI4I 2020 dataset.
-- Handling class imbalance and evaluating failure prediction performance.
-- Model tracking, dataset versioning and reproducible training pipelines.
-- Automated continuous training and champion model selection.
-- REST API, monitoring, testing and interactive web application.
-
-**Results:** 10,000 records | Six benchmarked models | Best benchmark AUC-ROC of 98.3%.
-
-**Tech Stack:** `Python` `Scikit-learn` `XGBoost` `Random Forest` `MLflow` `DVC` `FastAPI` `React` `Docker`
-
----
-
-### 🚘 VehiDE — AI-Powered Vehicle Damage Assessment
-
-> Computer Vision | Instance Segmentation | OCR | Generative AI
-
-AI-powered vehicle damage assessment solution developed during the **AXA GBS Morocco HackShield Graduate Hackathon 2026**.
-
-- Automatic vehicle damage detection and instance segmentation.
-- Training and evaluation of YOLO-based computer vision models.
-- Processing approximately 13,600 images and 35,500 annotated regions.
-- OCR and RAG components for intelligent document processing.
-- Computer vision and document analysis integrated into an insurance-oriented solution.
-
-**Tech Stack:** `Python` `YOLO` `Ultralytics` `PyTorch` `OpenCV` `OCR` `RAG`
-
----
-
-### 🫀 ECG Classification — AKDITAL Innov
-
-> Deep Learning | Signal Processing | Healthcare AI
-
-AI and Data Science internship project focused on multi-format ECG processing and classification.
-
-- Standardization and quality control of 65,126 ECG recordings.
-- Signal preprocessing and clinical feature extraction.
-- Benchmarking of classical machine learning models.
-- Development of a 1D CNN architecture for raw 12-lead ECG signals.
-- Cross-database evaluation and external validation.
-- Interactive visualization of ECG signals and classification results.
-
-**Results:** Classical ML AUC-ROC ≈ 93.7% | CNN AUC-ROC ≈ 97%.
-
-**Tech Stack:** `Python` `PyTorch` `Scikit-learn` `XGBoost` `WFDB` `NeuroKit2` `SciPy` `Pandas` `NumPy` `Streamlit`
-
----
-
-### 🌍 [Strategeo — Geopolitical & Financial Intelligence](https://github.com/Seddzz/strategeo)
-
-> Agentic AI | Multi-Agent Systems | Financial Intelligence
-
-Multi-agent financial intelligence platform developed during the MIATHON hackathon at Mohammed First University.
-
-- Real-time geopolitical and financial information monitoring.
-- Multi-agent architecture for information collection and analysis.
-- Assessment of geopolitical risks and their potential financial impact.
-- Personalized alerts, strategic recommendations and automated reporting.
-- Interactive geopolitical risk visualization.
-- Human oversight and responsible AI principles.
-
-**Tech Stack:** `LangGraph` `Llama 3.3` `Groq` `Tavily` `FastAPI` `React` `D3.js` `Firebase` `SSE`
-
----
-
-### ⚕️ [SysOrient-Clinique — Multi-Agent Clinical Orientation](https://github.com/AouannarDoua/SysOrient-Clinique)
-
-> Multi-Agent Systems | LLMs | MCP | Healthcare AI
-
-Intelligent clinical orientation platform based on specialized AI agents and human-in-the-loop interactions.
-
-- Three specialized agents orchestrated using LangGraph.
-- Local Qwen LLM integration with Ollama.
-- MCP-based communication with external tools.
-- Automated PDF report generation.
-- Interactive Streamlit interface and FastAPI backend.
-
-**Results:** Report generation below 15 seconds | Journey completion rate above 95%.
-
-**Tech Stack:** `Python` `LangGraph` `FastAPI` `Streamlit` `Ollama` `Qwen` `MCP` `Docker`
-
----
-
-## 📂 Additional Projects
-
-| Project | Description | Technologies |
-|---------|-------------|--------------|
-| BladiNadif | AI-powered predictive waste collection and route optimization | Python, Random Forest, IoT |
-| Repo-Lens | Intelligent source code and repository search | Python, BM25, TF-IDF |
-| CareerTrack | Internship application tracking platform | AWS, Docker, MySQL |
-| [DRL Interactive Explorer](https://github.com/AouannarDoua/DRL_Interactive_Explorer) | Interactive learning platform for Deep Reinforcement Learning | Python, JavaScript |
-| Real-Time Object Detection | Mobile computer vision application | PyTorch, OpenCV, Flutter |
-| Biometric Authentication | Face recognition and access control | Python, DeepFace, TensorFlow |
-| Waste Classification | Deep learning-based image classification | PyTorch, CNN, FastAPI |
-| Mobile Absence Management | Android application for attendance management | Java, Android |
-
----
-
-## 🏆 Hackathons
-
-| Event | Project | Domain |
-|-------|---------|--------|
-| HackShield Graduate Hackathon 2026 — AXA GBS Morocco | VehiDE | Computer Vision & Generative AI |
-| MIATHON — Mohammed First University | Strategeo | Agentic AI & Financial Intelligence |
-| Ramadan AI Hackathon | BladiNadif | Predictive Analytics & Smart Cities |
-
----
-
-## 💼 Professional Experience
-
-| Period | Position | Company |
-|--------|----------|---------|
-| Aug – Sep 2026 | AI & Data Science Intern | AKDITAL Innov, Casablanca |
-| Apr – Oct 2024 | Web Developer Intern | Medeva Solutions, Nador |
-| Jul 2023 | Web Developer Intern | Bagdys, Nador |
-
----
-
-## 🎓 Education
-
-| Degree | Institution | Period |
-|--------|-------------|--------|
-| Engineering Degree — Artificial Intelligence | ENIAD, Mohammed First University | 2024 – 2027 |
-| DUT — Web and Mobile Application Development | EST Nador, Mohammed First University | 2022 – 2024 |
-| Baccalaureate — Physical Sciences | Lycée Farkhana, Nador | 2021 – 2022 |
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AouannarDoua&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AouannarDoua&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AouannarDoua&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🌍 Languages
-
-- Arabic — Native
-- Amazigh — Fluent
-- French — Professional working proficiency
-- English — Intermediate to professional proficiency
-
----
-
-## 📫 Let's Connect
-
-- Portfolio: [doua-aouannar-portfolio.vercel.app](https://doua-aouannar-portfolio.vercel.app)
-- LinkedIn: [Doua Aouannar](https://www.linkedin.com/in/doua-aouannar-3618912b9)
-- Email: [daouannar20@gmail.com](mailto:daouannar20@gmail.com)
-- GitHub: [AouannarDoua](https://github.com/AouannarDoua)
-
-<p align="center">
-  <i>Building intelligent, reliable and impactful AI solutions.</i>
-</p>
+je veux ameliorer ca et quel projet j ajoute ici \<p align="center">\
+&#x20; \<img src="banner.png" alt="Doua Aouannar Banner" width="100%"/>\
+\</p>\
+\
+\<h1 align="center">👋 Hi, I'm Doua AOUANNAR\</h1>\
+\<h3 align="center">🤖 AI & Data Science Engineering Student | NLP • RAG • Computer Vision • Multi-Agent Systems\</h3>\
+\
+\<p align="center">\
+&#x20; \<a href="https\://linkedin.com/in/doua-aouannar-3618912b9">\
+&#x20;   \<img src="https\://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>\
+&#x20; \</a>\
+&#x20; \<a href="https\://github.com/AouannarDoua">\
+&#x20;   \<img src="https\://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>\
+&#x20; \</a>\
+&#x20; \<a href="mailto:daouannar20@gmail.com">\
+&#x20;   \<img src="https\://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>\
+&#x20; \</a>\
+\</p>\
+\
+\---\
+\
+\## 👩‍💻 About Me\
+\
+AI Engineering student at \*\*ENIAD Berkane — Université Mohammed Premier\*\*, focused on building practical AI systems.\
+\
+Final-year student in the AI engineering cycle, with hands-on experience in \*\*Machine Learning\*\*, \*\*Deep Learning\*\*, data processing and \*\*Generative AI\*\*. Experienced in developing and evaluating classification models, as well as designing solutions based on \*\*LLMs\*\* and \*\*multi-agent systems\*\*. Real projects. Not just theory.\
+\
+📍 Morocco \&nbsp;|\&nbsp; 🎯 \*\*Currently seeking a final-year PFE internship in AI/ML, RAG, LLMs, or intelligent systems in Morocco or abroad\*\* — 6 months, starting January 2027\
+\
+\---\
+\
+\## 🛠️ Tech Stack\
+\
+\*\*🤖 AI & Machine Learning\*\*\
+\
+\<p>\
+&#x20; \<img src="https\://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" />\
+\</p>\
+\
+\`Machine Learning\` \`Deep Learning\` \`Computer Vision\` \`NLP\` \`OCR\` \`HuggingFace\` \`LangChain\` \`LangGraph\` \`FAISS\` \`BM25\`\
+\
+\*\*🧠 Generative AI & LLMs\*\*\
+\
+\`LLMs\` \`RAG\` \`AI Agents\` \`Embeddings\` \`Semantic Search\` \`Prompt Engineering\`\
+\
+\*\*⚙️ Backend & APIs\*\*\
+\
+\<p>\
+&#x20; \<img src="https\://skillicons.dev/icons?i=fastapi,flask,docker" />\
+\</p>\
+\
+\`REST API\` \`JWT\` \`MCP\` \`Streamlit\`\
+\
+\*\*🌐 Frontend & Mobile\*\*\
+\
+\<p>\
+&#x20; \<img src="https\://skillicons.dev/icons?i=react,nextjs,flutter,typescript,js" />\
+\</p>\
+\
+\*\*📊 Data & BI\*\*\
+\
+\<p>\
+&#x20; \<img src="https\://skillicons.dev/icons?i=mysql,sqlite" />\
+\</p>\
+\
+\`Power BI\` \`Pandas\` \`NumPy\` \`SciPy\` \`Matplotlib\` \`Plotly\`\
+\
+\*\*🔧 Tools\*\*\
+\
+\<p>\
+&#x20; \<img src="https\://skillicons.dev/icons?i=git,github,jupyter,vscode" />\
+\</p>\
+\
+\`Google Colab\` \`Agile (Scrum/Kanban)\`\
+\
+\---\
+\
+\## 🚀 Featured Projects\
+\
+\### 🏛️ [Mizan — AI Legal Assistant for Moroccan SMEs]\(https\://github.com/AouannarDoua/LegalAI_Morocco_PFA)\
+\> Bilingual AI legal assistant designed to help Moroccan SMEs interact with legal and judicial information — PFA project, ENIAD Berkane\
+\
+\- 🔍 Automated scraping and processing pipeline for \*\*4,176 Moroccan judicial decisions\*\* + \*\*100 laws\*\*\
+\- 📄 OCR + PyMuPDF document extraction\
+\- 🔀 Hybrid retrieval combining \*\*BM25 + FAISS\*\*\
+\- 🌍 Multilingual embeddings using \`multilingual-e5-small\`\
+\- 🤖 \*\*Llama 3.3 70B\*\* (via Groq) for answer generation\
+\- ✅ Source-grounded responses designed to reduce hallucinations\
+\- 🏗️ Full-stack architecture with React, Flask and Docker\
+\- \*\*Stack:\*\* \`RAG\` \`BM25\` \`FAISS\` \`Llama 3.3\` \`Flask\` \`React\` \`PyMuPDF\` \`OCR\` \`Docker\`\
+\- ⚡ \*\*Recall@4 = 0.92\*\* | \*\*MRR@8 = 0.94\*\* | 92% hallucination-evaluation score | 100% source fidelity\
+\
+\---\
+\
+\### ⚕️ [SysOrient-Clinique — Multi-Agent Clinical Orientation]\(https\://github.com/AouannarDoua/SysOrient-Clinique)\
+\> Multi-agent clinical orientation workflow developed as a Multi-Agent Systems course project\
+\
+\- 🧭 Guides patients through a structured clinical journey using specialized AI agents, with human-in-the-loop interactions\
+\- 🤖 3 specialized agents built with LangGraph (StateGraph, interrupts, orchestration)\
+\- 🖥️ Local \*\*Qwen\*\* LLM via Ollama/Docker + MCP server\
+\- 📄 Automated PDF reporting · Streamlit frontend · FastAPI backend\
+\- \*\*Stack:\*\* \`LangGraph\` \`FastAPI\` \`Streamlit\` \`Ollama\` \`MCP\` \`Docker\`\
+\- ⚡ Full report in \*\*< 15s\*\* | Journey completion rate \*\*> 95%\*\*\
+\
+\---\
+\
+\### 🫀 ECG Classification — Deep Learning on Raw Physiological Signals\
+\> AI internship project at \*\*Akdital\*\*, Casablanca — clinical-grade ECG analysis pipeline\
+\
+\- 🧹 Built a standardization and quality-control pipeline for \*\*multi-format ECG data\*\*, including signal processing and feature extraction for classification\
+\- 🧠 Designed a \*\*1D CNN in PyTorch\*\* trained directly on the raw 12-lead ECG signal (4 convolutional blocks), complementing classical ML models built on hand-crafted features\
+\- ⚖️ Benchmarked the deep learning approach against classical ML (Scikit-learn, XGBoost) on the same task\
+\- 🖥️ Set up a dedicated training environment (Python 3.12, NVIDIA GPU) and ran \*\*cross-database generalization tests\*\* to compare robustness between both approaches\
+\- 📊 Interactive Streamlit interface for signal exploration and model results\
+\- \*\*Stack:\*\* \`Python\` \`PyTorch\` \`NumPy\` \`Pandas\` \`SciPy\` \`WFDB\` \`NeuroKit2\` \`Scikit-learn\` \`XGBoost\` \`Streamlit\` \`Matplotlib\`\
+\- ⚡ \*\*AUC-ROC = 0.97\*\* on the ECG classification model\
+\
+\---\
+\
+\### 🟠 [DRL Interactive Explorer]\(https\://github.com/AouannarDoua/DRL_Interactive_Explorer)\
+\> Interactive website to explore and learn Deep Reinforcement Learning\
+\
+\- 🎮 Real-time visualization of environments and agents\
+\- \*\*Stack:\*\* \`HTML\` \`JavaScript\` \`Python\`\
+\
+\---\
+\
+\### 🟡 Other Projects\
+\
+\| Project | Description | Stack | KPI |\
+\|--------|-------------|-------|-----|\
+\| 📷 Object detection (mobile) | Real-time CNN integrated into a Flutter app | \`PyTorch\` \`OpenCV\` \`Flutter\` | \~20 FPS · mAP \~88% |\
+\| 👤 Face recognition | Real-time biometric access control | \`Python\` \`DeepFace\` \`OpenCV\` | \~96% accuracy · < 1s per face |\
+\| ♻️ Waste classification | PyTorch CNN served through a FastAPI API | \`PyTorch\` \`FastAPI\` | 90–95% accuracy |\
+\
+\---\
+\
+\## 🏆 Hackathons\
+\
+\### ♻️ [BladiNadif — Predictive Dynamic Routing for Waste Collection]\(https\://github.com/AouannarDoua)\
+\> Ramadan AI Hackathon — Ministry of Digital Transition & Jazar Institut\
+\
+Waste management system based on predictive dynamic routing, built for SOS Déchets (Oujda) with Sanae Ouadeh, Oualid Boutaleb and Imad Eddine Amraqui.\
+\
+\- 🛰️ IoT bin sensors + truck RFID tags + data warehouse as data sources\
+\- 🌲 \*\*Random Forest Classifier\*\* predicting bin fill levels (\*\*96.9% accuracy\*\*)\
+\- 🗺️ Automatic generation of optimized routes instead of fixed, random collection rounds\
+\- 📊 "Smart Waste Governance" dashboard: predictive map, alerts, recommended tours\
+\- \*\*Stack:\*\* \`Python\` \`Random Forest\` \`IoT\` \`RFID\` \`Data Warehouse\` \`Google AI Studio\`\
+\- ⚡ \*\*-66 stops/day\*\* (-36.8%) | \*\*-22% diesel consumption\*\* | \*\*-49,500 MAD/year per truck\*\* | \*\*-3.4 tons of CO2/year per truck\*\*\
+\
+\---\
+\
+\### 🧠 [Strategeo — Geopolitical Financial Intelligence]\(https\://github.com/Seddzz/strategeo)\
+\> CDG Capital MIATHON 2025 — 72-hour responsible AI hackathon, Université Mohammed Premier, Oujda\
+\
+Multi-agent financial intelligence platform developed by a team of 5 to address two financial intelligence challenges. The platform combines AI agents, real-time information retrieval, financial analysis, interactive visualization and automated reporting — helping Moroccan companies and investors anticipate how geopolitical risk hits their portfolio.\
+\
+\- 🌐 Real-time monitoring of geopolitical events, currencies and commodities (NewsAPI, ExchangeRate-API)\
+\- 🤖 AI analysis of the company's own context via uploaded strategic documents\
+\- 🚨 Personalized alert feed with an impact chain quantified in MAD and a recommended action\
+\- 🌍 Interactive geopolitical risk globe + evolving Strategic Risk Score (30/60/90 days)\
+\- 🔐 Responsible AI: no automated financial decisions, mandatory human approval, full logging\
+\- \*\*Stack:\*\* \`LangGraph\` \`Groq Llama 3.3 70B\` \`Tavily\` \`FastAPI\` \`SSE\` \`React\` \`D3.js\` \`ReportLab\` \`Firebase\`\
+\
+\---\
+\
+\## 📊 GitHub Stats\
+\
+\<p align="center">\
+&#x20; \<img src="https\://github-readme-stats.vercel.app/api?username=AouannarDoua&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>\
+&#x20; \<img src="https\://github-readme-stats.vercel.app/api/top-langs/?username=AouannarDoua&layout=compact&theme=tokyonight&hide_border=true" height="165"/>\
+\</p>\
+\
+\---\
+\
+\## 💼 Experience\
+\
+\| Period | Role | Company |\
+\|---------|-------|------------|\
+\| 2025 (2 months) | AI Intern — ECG data pipeline & 1D CNN (AUC-ROC 0.97) | Akdital, Casablanca |\
+\| Apr – Oct 2024 | Web Developer — 6-month internship | Medeva Solutions, Nador |\
+\| 2023 | Web Developer — 1-month internship | Bagdys, Nador |\
+\
+\---\
+\
+\## 🎓 Education\
+\
+\| Degree | School | Year |\
+\|---------|-------|-------|\
+\| Engineering Cycle — Artificial Intelligence | ENIAD Berkane | 2024 – present |\
+\| Technical Degree (DUT) — Web & Mobile Development | EST Nador | 2022 – 2024 |\
+\| Baccalaureate — Physical Sciences | Lycée Farkhana, Nador | 2021 – 2022 |\
+\
+\---\
+\
+\## 🌍 Languages\
+\
+\`French — Fluent\` \`English — Fluent\` \`Arabic — Fluent\` \`Amazigh — Fluent\`\
+\
+\---\
+\
+\<p align="center">⭐ Feel free to explore my repos and reach out for any collaboration!\</p>\
+\
+\<p align="center">\
+&#x20; \<a href="mailto:daouannar20@gmail.com">📧 daouannar20@gmail.com\</a> \&nbsp;|\&nbsp;\
+&#x20; \<a href="https\://linkedin.com/in/doua-aouannar-3618912b9">🔵 LinkedIn\</a>\
+\</p>\
+\
+\<p align="center">\<i>"Build things that matter. Learn things that last."\</i> 🚀\</p>\
